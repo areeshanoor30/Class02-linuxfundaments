@@ -12,7 +12,7 @@ This repository contains my hands-on lab documentation for **Class 2: Linux Fund
 
 ## 📂 Lab Tasks & Documentation
 
-| Task | Topic | Documentation | Status |
+| Task | Topic | Status |
 | :--- | :--- | :--- | :--- |
 | **Task 01** | Identify Linux System, Distribution & Architecture | ✅ Completed |
 | **Task 02** | Explore the Linux File System Hierarchy |✅ Completed |
