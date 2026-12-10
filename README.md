@@ -18,9 +18,9 @@ Click any task report below to view the full step-by-step screenshots and termin
 * 📄 **[Task 03: Terminal, Shell, CLI & Command Structure](./Task-03.pdf)**
 * 📄 **[Task 04: CLI Navigation & File Paths](./Task-04.pdf)**
 * 📄 **[Task 05: Create, Copy, Move, Rename & Delete Files](./Task-05.pdf)**
-* 📄 **[Task 06: View, Edit & Search Files](./Task-06.pdf)** *(Uploading soon)*
-* 📄 **[Task 07: Account Types, User Files, sudo & su](./Task-07.pdf)** *(Uploading soon)*
-* 📄 **[Task 08: Create, Modify, Secure & Delete User Accounts](./Task-08.pdf)** *(Uploading soon)*
+* 📄 **[Task 06: View, Edit & Search Files](./Task-06.pdf)** 
+* 📄 **[Task 07: Account Types, User Files, sudo & su](./Task-07.pdf)** 
+* 📄 **[Task 08: Create, Modify, Secure & Delete User Accounts](./Task-08.pdf)** 
 * 📄 **[Task 09: User & Group Management](./Task-09.pdf)** *(Uploading soon)*
 * 📄 **[Task 10: File Ownership & Permissions](./Task-10.pdf)** *(Uploading soon)*
 
