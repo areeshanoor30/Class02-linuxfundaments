@@ -102,6 +102,7 @@ Click any task report below to view the full step-by-step screenshots and termin
 
 ## 🔗 LinkedIn Post
 Check out my LinkedIn post summarizing my key takeaways from this lab:  
+https://lnkd.in/p/d2gGzdJ2
 
 
 
